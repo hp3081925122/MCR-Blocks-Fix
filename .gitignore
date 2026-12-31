@@ -1,0 +1,20 @@
+# Gradle 构建与缓存目录
+.gradle/
+build/
+run/
+run-data/
+out/
+
+# IDE 配置文件
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# 迁移过程文档不提交到远程
+MIGRATION_1211.md
+*迁移文档*.md
